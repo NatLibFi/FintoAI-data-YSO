@@ -1,12 +1,12 @@
-md5: 4e5a6d7a220993387b9f4ff93e8eb7e7
+md5: aeae303c4b115cd1d315c4463596071c
 deps:
-- md5: c6faf7c29b20719896c7f057fd1ad634.dir
+- md5: fe07e1f0cc0c9bd339e58edf58ff060a.dir
   size: 122284
   nfiles: 100
   path: /data/Annif-corpora-restricted/satakunnan-kansa/test3/
   hash: md5
 outs:
-- md5: c6faf7c29b20719896c7f057fd1ad634.dir
+- md5: fe07e1f0cc0c9bd339e58edf58ff060a.dir
   size: 122284
   nfiles: 100
   path: satakunnan-kansa-3
