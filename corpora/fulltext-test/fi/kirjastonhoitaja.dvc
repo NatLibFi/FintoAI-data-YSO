@@ -1,13 +1,13 @@
-md5: 9bbbb23c8e4e535ed712069b21142b7c
+md5: afaee1149f58d0f5edc319ea2a5e83d5
 deps:
-- md5: 95dd87cee780eb78e595361f7de7a3d7.dir
-  size: 466417
+- md5: 6bc938702521f84d9ca286d62600ab80.dir
+  size: 466442
   nfiles: 624
   path: /data/Annif-corpora/fulltext/kirjastonhoitaja/test/
   hash: md5
 outs:
-- md5: 95dd87cee780eb78e595361f7de7a3d7.dir
-  size: 466417
+- md5: 6bc938702521f84d9ca286d62600ab80.dir
+  size: 466442
   nfiles: 624
   path: kirjastonhoitaja
   hash: md5

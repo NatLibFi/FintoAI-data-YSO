@@ -1,13 +1,13 @@
-md5: 890dd4d7426b1ceed615ac6ffb4233c8
+md5: f349365d1fcf02687dc0cf05107f3f1b
 deps:
-- md5: b6415e668b345fec93c2b48ac350daaf.dir
-  size: 119290434
-  nfiles: 998
+- md5: 76dae1cb6bb3139350da9a4f9c25a273.dir
+  size: 146195892
+  nfiles: 1497
   path: /data/Annif-corpora-local/fulltext-train/en/jyu-theses
   hash: md5
 outs:
-- md5: b6415e668b345fec93c2b48ac350daaf.dir
-  size: 119290434
-  nfiles: 998
+- md5: 76dae1cb6bb3139350da9a4f9c25a273.dir
+  size: 146195892
+  nfiles: 1497
   path: jyu-theses
   hash: md5

@@ -1,13 +1,13 @@
-md5: 031fea98101da59b4cb5f49ffcb2af62
+md5: b6bbfab64965314787c2d58ac1094c4d
 deps:
-- md5: c3386db0cd3d7a0fe2aef21c4411a748.dir
-  size: 919331
+- md5: c3f219d29aabe7dcf8fda9ca7f5a2ce4.dir
+  size: 919293
   nfiles: 1488
   path: /data/Annif-corpora-local/fulltext-train/sv/kirjaesittelyt2021
   hash: md5
 outs:
-- md5: c3386db0cd3d7a0fe2aef21c4411a748.dir
-  size: 919331
+- md5: c3f219d29aabe7dcf8fda9ca7f5a2ce4.dir
+  size: 919293
   nfiles: 1488
   path: kirjaesittelyt2021
   hash: md5

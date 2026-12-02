@@ -1,13 +1,13 @@
-md5: fd4d174780939faba4eb161aa761ea70
+md5: 31d9c5b2fc21a48f1169034dc8a98a6f
 deps:
-- md5: 93f487a9a05fbc4352cce7c599133dda.dir
-  size: 815900870
+- md5: d30f8d492690c1385d9ab2a198243245.dir
+  size: 815900955
   nfiles: 2104
   path: /data/Annif-corpora-local/fulltext-train/sv/abo-theses
   hash: md5
 outs:
-- md5: 688e1ba68b901e7298068fe3a88d2819.dir
-  size: 81123870
+- md5: 6da218d9ff1cd6f4c1295b81a21bf25c.dir
+  size: 81123955
   nfiles: 1565
   path: abo-theses
   hash: md5
