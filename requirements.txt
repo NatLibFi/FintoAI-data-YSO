@@ -1,1 +1,4 @@
-annif[fasttext,omikuji,nn,voikko]==1.4.1
+--index-url https://download.pytorch.org/whl/cpu
+--extra-index-url https://pypi.org/simple
+annif[fasttext,omikuji,nn,voikko]==1.5
+nltk==3.10.3

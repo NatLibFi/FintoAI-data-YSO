@@ -1,13 +1,13 @@
-md5: d71b1469b7a05835cc8de1bc51f6170d
+md5: 109ffe47c135de1cf666f000724c98b0
 deps:
-- md5: 92696d7a45944b48ad6106e2f5107def.dir
-  size: 677514
+- md5: 95879fa67e4779319dbc2c8ef724f2d1.dir
+  size: 677507
   nfiles: 1120
   path: /data/Annif-corpora-restricted/kirjaesittelyt2021/yso/swe/test
   hash: md5
 outs:
-- md5: 92696d7a45944b48ad6106e2f5107def.dir
-  size: 677514
+- md5: 95879fa67e4779319dbc2c8ef724f2d1.dir
+  size: 677507
   nfiles: 1120
   path: kirjaesittelyt2021
   hash: md5

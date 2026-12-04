@@ -1,11 +1,11 @@
-md5: ed0623b52eef527258c905d8fd6b31db
+md5: c4b34c4be95739bc260145a2b26b625a
 deps:
-- md5: 209a80bcd195f832f10838e8fc80e41e
-  size: 100633842
+- md5: 97d610ae8466e99743ba1170de7c3eb9
+  size: 100530039
   path: /data/Annif-corpora/training/yso-finna-fi-01.tsv.gz
   hash: md5
 outs:
-- md5: 209a80bcd195f832f10838e8fc80e41e
-  size: 100633842
+- md5: 97d610ae8466e99743ba1170de7c3eb9
+  size: 100530039
   path: yso-finna-fi-01.tsv.gz
   hash: md5

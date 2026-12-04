@@ -9,47 +9,47 @@ stages:
     deps:
     - path: requirements.txt
       hash: md5
-      md5: 28b6d93cab3190791b2ac2145badd17c
-      size: 41
+      md5: ea68d35f27e9b5de18898973a2dea58e
+      size: 143
     outs:
     - path: venv-installed
       hash: md5
-      md5: 28b6d93cab3190791b2ac2145badd17c
-      size: 41
+      md5: ea68d35f27e9b5de18898973a2dea58e
+      size: 143
   load-vocab:
     cmd: venv/bin/annif load-vocab --force yso corpora/yso-skos.ttl
     deps:
     - path: corpora/yso-skos.ttl
       hash: md5
-      md5: a53ac7729245a958c458bd86a2bcc8f6
-      size: 36844217
+      md5: e0fbc111957b149a2078f5248b0d8047
+      size: 37053784
     - path: venv-installed
       hash: md5
-      md5: 28b6d93cab3190791b2ac2145badd17c
-      size: 41
+      md5: ea68d35f27e9b5de18898973a2dea58e
+      size: 143
     outs:
     - path: data/vocabs/yso
       hash: md5
-      md5: 9ff7eefccbd556199aa4b83049b45689.dir
-      size: 66640344
+      md5: 9c4ab28a5a4d4d7818def412fe948a8a.dir
+      size: 66968712
       nfiles: 3
   train-mllm@fi:
     cmd: venv/bin/annif train yso-mllm-fi corpora/fulltext-train/fi/*/ -j 16
     deps:
     - path: corpora/fulltext-train/fi
       hash: md5
-      md5: 32f05330dba1c5f6bdb95e39a4e12775.dir
-      size: 413860860
+      md5: 0166942f874fb127362ad9d15e7d42a7.dir
+      size: 413860865
       nfiles: 5583
     - path: data/vocabs/yso
       hash: md5
-      md5: 9ff7eefccbd556199aa4b83049b45689.dir
-      size: 66640344
+      md5: 9c4ab28a5a4d4d7818def412fe948a8a.dir
+      size: 66968712
       nfiles: 3
     - path: venv-installed
       hash: md5
-      md5: 28b6d93cab3190791b2ac2145badd17c
-      size: 41
+      md5: ea68d35f27e9b5de18898973a2dea58e
+      size: 143
     params:
       projects.toml:
         yso-mllm-fi:
@@ -64,26 +64,26 @@ stages:
     outs:
     - path: data/projects/yso-mllm-fi
       hash: md5
-      md5: f12bab092bb9b06ffb04741bdf847f2b.dir
-      size: 35191443
+      md5: 6314831cf6ecc9865ca2dfd8a3b5b1f2.dir
+      size: 35270671
       nfiles: 2
   train-mllm@en:
     cmd: venv/bin/annif train yso-mllm-en corpora/fulltext-train/en/*/ -j 16
     deps:
     - path: corpora/fulltext-train/en
       hash: md5
-      md5: b8c438abdf857d423c4e69bd0a6890be.dir
-      size: 311431159
+      md5: ac53737aae1e3c16f57a16ece3ee5572.dir
+      size: 311431219
       nfiles: 5452
     - path: data/vocabs/yso
       hash: md5
-      md5: 9ff7eefccbd556199aa4b83049b45689.dir
-      size: 66640344
+      md5: 9c4ab28a5a4d4d7818def412fe948a8a.dir
+      size: 66968712
       nfiles: 3
     - path: venv-installed
       hash: md5
-      md5: 28b6d93cab3190791b2ac2145badd17c
-      size: 41
+      md5: ea68d35f27e9b5de18898973a2dea58e
+      size: 143
     params:
       projects.toml:
         yso-mllm-en:
@@ -98,26 +98,26 @@ stages:
     outs:
     - path: data/projects/yso-mllm-en
       hash: md5
-      md5: 1da62da01de244564997047b5834a0d0.dir
-      size: 40325324
+      md5: a1d3ce342fc7ccf72ca4d5eba0b5bd28.dir
+      size: 40296221
       nfiles: 2
   train-mllm@sv:
     cmd: venv/bin/annif train yso-mllm-sv corpora/fulltext-train/sv/*/ -j 16
     deps:
     - path: corpora/fulltext-train/sv
       hash: md5
-      md5: 8d51c56fc8d74aa22ef0a06a874a9cc0.dir
-      size: 155099487
+      md5: 995511eacbebe4d6f2055bf308a03979.dir
+      size: 155099572
       nfiles: 3754
     - path: data/vocabs/yso
       hash: md5
-      md5: 9ff7eefccbd556199aa4b83049b45689.dir
-      size: 66640344
+      md5: 9c4ab28a5a4d4d7818def412fe948a8a.dir
+      size: 66968712
       nfiles: 3
     - path: venv-installed
       hash: md5
-      md5: 28b6d93cab3190791b2ac2145badd17c
-      size: 41
+      md5: ea68d35f27e9b5de18898973a2dea58e
+      size: 143
     params:
       projects.toml:
         yso-mllm-sv:
@@ -132,8 +132,8 @@ stages:
     outs:
     - path: data/projects/yso-mllm-sv
       hash: md5
-      md5: 0332ab0aac85c62ec7c12cc5bab4d356.dir
-      size: 18633880
+      md5: 8fef4f563e3ef40281e67421fbe230f2.dir
+      size: 18627916
       nfiles: 2
   train-omikuji@sv:
     cmd: venv/bin/annif train yso-bonsai-sv 
@@ -141,18 +141,18 @@ stages:
     deps:
     - path: corpora/shorttext-train/sv/
       hash: md5
-      md5: 0d266a9796f5c7f714eb62876097d339.dir
-      size: 48167101
+      md5: 84fbd87c6b1825d562df47ff5afd69e6.dir
+      size: 48793623
       nfiles: 3
     - path: data/vocabs/yso
       hash: md5
-      md5: 9ff7eefccbd556199aa4b83049b45689.dir
-      size: 66640344
+      md5: 9c4ab28a5a4d4d7818def412fe948a8a.dir
+      size: 66968712
       nfiles: 3
     - path: venv-installed
       hash: md5
-      md5: 28b6d93cab3190791b2ac2145badd17c
-      size: 41
+      md5: ea68d35f27e9b5de18898973a2dea58e
+      size: 143
     params:
       projects.toml:
         yso-bonsai-sv:
@@ -172,8 +172,8 @@ stages:
     outs:
     - path: data/projects/yso-bonsai-sv
       hash: md5
-      md5: 8d7e4001435b0c225d10e823d15e5e2c.dir
-      size: 1156713156
+      md5: 3418cfb90ec72a00ff260544aed2aff1.dir
+      size: 1151898606
       nfiles: 6
   train-omikuji@en:
     cmd: venv/bin/annif train yso-bonsai-en 
@@ -181,18 +181,18 @@ stages:
     deps:
     - path: corpora/shorttext-train/en/
       hash: md5
-      md5: 0515a7d19ca3711b7fef7fec6fcf2c85.dir
-      size: 107183502
+      md5: ecfe99912924969be708d8448c6d6e78.dir
+      size: 108136589
       nfiles: 5
     - path: data/vocabs/yso
       hash: md5
-      md5: 9ff7eefccbd556199aa4b83049b45689.dir
-      size: 66640344
+      md5: 9c4ab28a5a4d4d7818def412fe948a8a.dir
+      size: 66968712
       nfiles: 3
     - path: venv-installed
       hash: md5
-      md5: 28b6d93cab3190791b2ac2145badd17c
-      size: 41
+      md5: ea68d35f27e9b5de18898973a2dea58e
+      size: 143
     params:
       projects.toml:
         yso-bonsai-en:
@@ -212,8 +212,8 @@ stages:
     outs:
     - path: data/projects/yso-bonsai-en
       hash: md5
-      md5: b475546f4f3d5845e6da868754cb6c98.dir
-      size: 2484433799
+      md5: dd6fab741862a2881776209bdb10b794.dir
+      size: 2514563552
       nfiles: 6
   train-omikuji@fi:
     cmd: venv/bin/annif train yso-bonsai-fi 
@@ -221,18 +221,18 @@ stages:
     deps:
     - path: corpora/shorttext-train/fi/
       hash: md5
-      md5: 6fd4118c72ce2a735e9365a5b5699a44.dir
-      size: 376997444
+      md5: 144d2865138ba7d6c91688194dfb509e.dir
+      size: 378957118
       nfiles: 9
     - path: data/vocabs/yso
       hash: md5
-      md5: 9ff7eefccbd556199aa4b83049b45689.dir
-      size: 66640344
+      md5: 9c4ab28a5a4d4d7818def412fe948a8a.dir
+      size: 66968712
       nfiles: 3
     - path: venv-installed
       hash: md5
-      md5: 28b6d93cab3190791b2ac2145badd17c
-      size: 41
+      md5: ea68d35f27e9b5de18898973a2dea58e
+      size: 143
     params:
       projects.toml:
         yso-bonsai-fi:
@@ -252,8 +252,8 @@ stages:
     outs:
     - path: data/projects/yso-bonsai-fi
       hash: md5
-      md5: b1e360a39f60a3a688364d65470a99f6.dir
-      size: 5457797850
+      md5: 53b2a863d10c570a59f7149f1865edc3.dir
+      size: 5494689837
       nfiles: 6
   train-fasttext@sv:
     cmd: venv/bin/annif train yso-fasttext-sv 
@@ -261,18 +261,18 @@ stages:
     deps:
     - path: corpora/shorttext-train/sv/
       hash: md5
-      md5: 0d266a9796f5c7f714eb62876097d339.dir
-      size: 48167101
+      md5: 84fbd87c6b1825d562df47ff5afd69e6.dir
+      size: 48793623
       nfiles: 3
     - path: data/vocabs/yso
       hash: md5
-      md5: 9ff7eefccbd556199aa4b83049b45689.dir
-      size: 66640344
+      md5: 9c4ab28a5a4d4d7818def412fe948a8a.dir
+      size: 66968712
       nfiles: 3
     - path: venv-installed
       hash: md5
-      md5: 28b6d93cab3190791b2ac2145badd17c
-      size: 41
+      md5: ea68d35f27e9b5de18898973a2dea58e
+      size: 143
     params:
       projects.toml:
         yso-fasttext-sv:
@@ -296,8 +296,8 @@ stages:
     outs:
     - path: data/projects/yso-fasttext-sv
       hash: md5
-      md5: 4a03f392762832c0353236da4702fe2c.dir
-      size: 4970513342
+      md5: 69c7862571ecbdf9a2fb6c3b51c87b48.dir
+      size: 4978493198
       nfiles: 2
   train-fasttext@fi:
     cmd: venv/bin/annif train yso-fasttext-fi 
@@ -305,18 +305,18 @@ stages:
     deps:
     - path: corpora/shorttext-train/fi/
       hash: md5
-      md5: 6fd4118c72ce2a735e9365a5b5699a44.dir
-      size: 376997444
+      md5: 144d2865138ba7d6c91688194dfb509e.dir
+      size: 378957118
       nfiles: 9
     - path: data/vocabs/yso
       hash: md5
-      md5: 9ff7eefccbd556199aa4b83049b45689.dir
-      size: 66640344
+      md5: 9c4ab28a5a4d4d7818def412fe948a8a.dir
+      size: 66968712
       nfiles: 3
     - path: venv-installed
       hash: md5
-      md5: 28b6d93cab3190791b2ac2145badd17c
-      size: 41
+      md5: ea68d35f27e9b5de18898973a2dea58e
+      size: 143
     params:
       projects.toml:
         yso-fasttext-fi:
@@ -340,8 +340,8 @@ stages:
     outs:
     - path: data/projects/yso-fasttext-fi
       hash: md5
-      md5: e440fa4c35f551fdab7a6f5186f8711b.dir
-      size: 7661959800
+      md5: 79dd8a8e81a89b48e35588218018ee9d.dir
+      size: 7670169670
       nfiles: 2
   train-fasttext@en:
     cmd: venv/bin/annif train yso-fasttext-en 
@@ -349,18 +349,18 @@ stages:
     deps:
     - path: corpora/shorttext-train/en/
       hash: md5
-      md5: 0515a7d19ca3711b7fef7fec6fcf2c85.dir
-      size: 107183502
+      md5: ecfe99912924969be708d8448c6d6e78.dir
+      size: 108136589
       nfiles: 5
     - path: data/vocabs/yso
       hash: md5
-      md5: 9ff7eefccbd556199aa4b83049b45689.dir
-      size: 66640344
+      md5: 9c4ab28a5a4d4d7818def412fe948a8a.dir
+      size: 66968712
       nfiles: 3
     - path: venv-installed
       hash: md5
-      md5: 28b6d93cab3190791b2ac2145badd17c
-      size: 41
+      md5: ea68d35f27e9b5de18898973a2dea58e
+      size: 143
     params:
       projects.toml:
         yso-fasttext-en:
@@ -384,45 +384,45 @@ stages:
     outs:
     - path: data/projects/yso-fasttext-en
       hash: md5
-      md5: 6ce3bb6628223438c0a6ca27d8c028a9.dir
-      size: 4125291040
+      md5: 15ccdb2be3ca45e9a7754ef3429f746f.dir
+      size: 4131743802
       nfiles: 2
   train-nn-ensemble@sv:
     cmd: venv/bin/annif train yso-sv corpora/fulltext-train/sv/*/ -j 16
     deps:
     - path: corpora/fulltext-train/sv
       hash: md5
-      md5: 8d51c56fc8d74aa22ef0a06a874a9cc0.dir
-      size: 155099487
+      md5: 995511eacbebe4d6f2055bf308a03979.dir
+      size: 155099572
       nfiles: 3754
     - path: data/projects/yso-bonsai-sv
       hash: md5
-      md5: 8d7e4001435b0c225d10e823d15e5e2c.dir
-      size: 1156713156
+      md5: 3418cfb90ec72a00ff260544aed2aff1.dir
+      size: 1151898606
       nfiles: 6
     - path: data/projects/yso-fasttext-sv
       hash: md5
-      md5: 4a03f392762832c0353236da4702fe2c.dir
-      size: 4970513342
+      md5: 69c7862571ecbdf9a2fb6c3b51c87b48.dir
+      size: 4978493198
       nfiles: 2
     - path: data/projects/yso-mllm-sv
       hash: md5
-      md5: 0332ab0aac85c62ec7c12cc5bab4d356.dir
-      size: 18633880
+      md5: 8fef4f563e3ef40281e67421fbe230f2.dir
+      size: 18627916
       nfiles: 2
     - path: data/vocabs/yso
       hash: md5
-      md5: 9ff7eefccbd556199aa4b83049b45689.dir
-      size: 66640344
+      md5: 9c4ab28a5a4d4d7818def412fe948a8a.dir
+      size: 66968712
       nfiles: 3
     - path: venv-installed
       hash: md5
-      md5: 28b6d93cab3190791b2ac2145badd17c
-      size: 41
+      md5: ea68d35f27e9b5de18898973a2dea58e
+      size: 143
     params:
       projects.toml:
         yso-sv:
-          name: ALLFO svenska (2026.3.Maimonides)
+          name: ALLFO svenska (2026.11.Nikomakhos)
           language: sv
           backend: nn_ensemble
           sources: 
@@ -435,45 +435,45 @@ stages:
     outs:
     - path: data/projects/yso-sv
       hash: md5
-      md5: 807dc38342edb83f16221eb8d4b85e35.dir
-      size: 1265236635
+      md5: bc752a649ae73411f2a9eea771e79581.dir
+      size: 1074391190
       nfiles: 3
   train-nn-ensemble@en:
     cmd: venv/bin/annif train yso-en corpora/fulltext-train/en/*/ -j 16
     deps:
     - path: corpora/fulltext-train/en
       hash: md5
-      md5: b8c438abdf857d423c4e69bd0a6890be.dir
-      size: 311431159
+      md5: ac53737aae1e3c16f57a16ece3ee5572.dir
+      size: 311431219
       nfiles: 5452
     - path: data/projects/yso-bonsai-en
       hash: md5
-      md5: b475546f4f3d5845e6da868754cb6c98.dir
-      size: 2484433799
+      md5: dd6fab741862a2881776209bdb10b794.dir
+      size: 2514563552
       nfiles: 6
     - path: data/projects/yso-fasttext-en
       hash: md5
-      md5: 6ce3bb6628223438c0a6ca27d8c028a9.dir
-      size: 4125291040
+      md5: 15ccdb2be3ca45e9a7754ef3429f746f.dir
+      size: 4131743802
       nfiles: 2
     - path: data/projects/yso-mllm-en
       hash: md5
-      md5: 1da62da01de244564997047b5834a0d0.dir
-      size: 40325324
+      md5: a1d3ce342fc7ccf72ca4d5eba0b5bd28.dir
+      size: 40296221
       nfiles: 2
     - path: data/vocabs/yso
       hash: md5
-      md5: 9ff7eefccbd556199aa4b83049b45689.dir
-      size: 66640344
+      md5: 9c4ab28a5a4d4d7818def412fe948a8a.dir
+      size: 66968712
       nfiles: 3
     - path: venv-installed
       hash: md5
-      md5: 28b6d93cab3190791b2ac2145badd17c
-      size: 41
+      md5: ea68d35f27e9b5de18898973a2dea58e
+      size: 143
     params:
       projects.toml:
         yso-en:
-          name: YSO English (2026.3.Maimonides)
+          name: YSO English (2026.11.Nikomakhos)
           language: en
           backend: nn_ensemble
           sources: 
@@ -486,45 +486,45 @@ stages:
     outs:
     - path: data/projects/yso-en
       hash: md5
-      md5: c11005f1118199e23adf2fe9653250d3.dir
-      size: 1265236635
+      md5: fb4c9d5e1185d1c321e54a75734358ae.dir
+      size: 1074391190
       nfiles: 3
   train-nn-ensemble@fi:
     cmd: venv/bin/annif train yso-fi corpora/fulltext-train/fi/*/ -j 16
     deps:
     - path: corpora/fulltext-train/fi
       hash: md5
-      md5: 32f05330dba1c5f6bdb95e39a4e12775.dir
-      size: 413860860
+      md5: 0166942f874fb127362ad9d15e7d42a7.dir
+      size: 413860865
       nfiles: 5583
     - path: data/projects/yso-bonsai-fi
       hash: md5
-      md5: b1e360a39f60a3a688364d65470a99f6.dir
-      size: 5457797850
+      md5: 53b2a863d10c570a59f7149f1865edc3.dir
+      size: 5494689837
       nfiles: 6
     - path: data/projects/yso-fasttext-fi
       hash: md5
-      md5: e440fa4c35f551fdab7a6f5186f8711b.dir
-      size: 7661959800
+      md5: 79dd8a8e81a89b48e35588218018ee9d.dir
+      size: 7670169670
       nfiles: 2
     - path: data/projects/yso-mllm-fi
       hash: md5
-      md5: f12bab092bb9b06ffb04741bdf847f2b.dir
-      size: 35191443
+      md5: 6314831cf6ecc9865ca2dfd8a3b5b1f2.dir
+      size: 35270671
       nfiles: 2
     - path: data/vocabs/yso
       hash: md5
-      md5: 9ff7eefccbd556199aa4b83049b45689.dir
-      size: 66640344
+      md5: 9c4ab28a5a4d4d7818def412fe948a8a.dir
+      size: 66968712
       nfiles: 3
     - path: venv-installed
       hash: md5
-      md5: 28b6d93cab3190791b2ac2145badd17c
-      size: 41
+      md5: ea68d35f27e9b5de18898973a2dea58e
+      size: 143
     params:
       projects.toml:
         yso-fi:
-          name: YSO suomi (2026.3.Maimonides)
+          name: YSO suomi (2026.11.Nikomakhos)
           language: fi
           backend: nn_ensemble
           sources: 
@@ -537,8 +537,8 @@ stages:
     outs:
     - path: data/projects/yso-fi
       hash: md5
-      md5: b8072e3b693f5fbc439334020edb9d19.dir
-      size: 1265236635
+      md5: 12a965bb53f961886d7cda96acda4056.dir
+      size: 1074391190
       nfiles: 3
   eval-fi@mllm:
     cmd:
@@ -909,18 +909,18 @@ stages:
     deps:
     - path: corpora/fulltext-test/sv
       hash: md5
-      md5: 56f3d867cbc52c525d56d33a79c7f704.dir
-      size: 66738107
+      md5: 2b0bd4583165a2291cab2dcfd4b36490.dir
+      size: 66738110
       nfiles: 1878
     - path: data/projects/yso-fasttext-sv
       hash: md5
-      md5: 4a03f392762832c0353236da4702fe2c.dir
-      size: 4970513342
+      md5: 69c7862571ecbdf9a2fb6c3b51c87b48.dir
+      size: 4978493198
       nfiles: 2
     - path: venv-installed
       hash: md5
-      md5: 28b6d93cab3190791b2ac2145badd17c
-      size: 41
+      md5: ea68d35f27e9b5de18898973a2dea58e
+      size: 143
     params:
       projects.toml:
         yso-fasttext-sv:
@@ -944,20 +944,20 @@ stages:
     outs:
     - path: reports/fasttext-sv-abo-theses.json
       hash: md5
-      md5: 7d437b01350850f86329b2b98aedbc03
-      size: 93
+      md5: 0c38e8224446829cc15195251b011890
+      size: 92
     - path: reports/fasttext-sv-jyu-theses.json
       hash: md5
-      md5: 5544b1a5bfd87da55400aeb272d1b2ab
+      md5: 64d6b8f9b583e9f41b648b5acb341b74
       size: 92
     - path: reports/fasttext-sv-kirjaesittelyt2021.json
       hash: md5
-      md5: de8ee5d224452bda8417d5a3ef3fbf7a
+      md5: 198d1d21a1ef0ee00c0fa5c3e04cf29a
       size: 93
     - path: reports/fasttext-sv-vapaakappaleet-orig.json
       hash: md5
-      md5: 350fd64a09208f56835290a7b95b07cb
-      size: 94
+      md5: 49e741cc6117ff1d5bd7af05c7bb11b0
+      size: 92
   eval-sv@sv:
     cmd:
     - venv/bin/annif eval yso-sv -j 1 -m F1@5 -m NDCG --metrics-file 
@@ -973,22 +973,22 @@ stages:
     deps:
     - path: corpora/fulltext-test/sv
       hash: md5
-      md5: 56f3d867cbc52c525d56d33a79c7f704.dir
-      size: 66738107
+      md5: 2b0bd4583165a2291cab2dcfd4b36490.dir
+      size: 66738110
       nfiles: 1878
     - path: data/projects/yso-sv
       hash: md5
-      md5: 807dc38342edb83f16221eb8d4b85e35.dir
-      size: 1265236635
+      md5: bc752a649ae73411f2a9eea771e79581.dir
+      size: 1074391190
       nfiles: 3
     - path: venv-installed
       hash: md5
-      md5: 28b6d93cab3190791b2ac2145badd17c
-      size: 41
+      md5: ea68d35f27e9b5de18898973a2dea58e
+      size: 143
     params:
       projects.toml:
         yso-sv:
-          name: ALLFO svenska (2026.3.Maimonides)
+          name: ALLFO svenska (2026.11.Nikomakhos)
           language: sv
           backend: nn_ensemble
           sources: 
@@ -1001,19 +1001,19 @@ stages:
     outs:
     - path: reports/sv-abo-theses.json
       hash: md5
-      md5: 57bb48bdd8477d7cd5037fc2189ad719
+      md5: 6fcc575c36a0b73e77671dfc08f463fa
       size: 92
     - path: reports/sv-jyu-theses.json
       hash: md5
-      md5: f160104ab7e01beaead1a3d4d247d103
-      size: 91
+      md5: 23e1cb450e1271ffe7bc94431eeaa8b8
+      size: 90
     - path: reports/sv-kirjaesittelyt2021.json
       hash: md5
-      md5: 75013de67296db62fff6ab4b8d42abc0
+      md5: 9cc1fc0a5db0e8f65b865706897a5c60
       size: 93
     - path: reports/sv-vapaakappaleet-orig.json
       hash: md5
-      md5: 7fdd79ad4deee0cc095a717027dee565
+      md5: 592dc899bf15f79a0a65339a7cd8cdd4
       size: 92
   eval-en@bonsai-en:
     cmd:
@@ -1030,18 +1030,18 @@ stages:
     deps:
     - path: corpora/fulltext-test/en
       hash: md5
-      md5: dfb9554aa1e70aad25069421179c25d9.dir
-      size: 352601068
+      md5: 7755275021a813299bd36b487a33f3f9.dir
+      size: 352601216
       nfiles: 4347
     - path: data/projects/yso-bonsai-en
       hash: md5
-      md5: b475546f4f3d5845e6da868754cb6c98.dir
-      size: 2484433799
+      md5: dd6fab741862a2881776209bdb10b794.dir
+      size: 2514563552
       nfiles: 6
     - path: venv-installed
       hash: md5
-      md5: 28b6d93cab3190791b2ac2145badd17c
-      size: 41
+      md5: ea68d35f27e9b5de18898973a2dea58e
+      size: 143
     params:
       projects.toml:
         yso-bonsai-en:
@@ -1061,19 +1061,19 @@ stages:
     outs:
     - path: reports/bonsai-en-abo-theses.json
       hash: md5
-      md5: 24737108b2c20b4595cacdf876b58bd4
-      size: 92
+      md5: 52cd5ffec7e5393783c6dc8f3081baca
+      size: 91
     - path: reports/bonsai-en-jyu-theses.json
       hash: md5
-      md5: 895bfc4c1f5a28a8e8649458f1cb67d2
-      size: 91
+      md5: a9677a3596b14a64da0d988c4d9ea3d3
+      size: 92
     - path: reports/bonsai-en-kirjaesittelyt2021.json
       hash: md5
-      md5: 18ad38903de234f236572676ab1b3aa2
+      md5: 8ca2c6c90a0313b365944d77a425ada4
       size: 92
     - path: reports/bonsai-en-vapaakappaleet-orig.json
       hash: md5
-      md5: 701861eeb4bd9504ec8365764fab0afa
+      md5: 50f8d016b62cc71cd7b3cade37854cf4
       size: 93
   eval-en@en:
     cmd:
@@ -1090,22 +1090,22 @@ stages:
     deps:
     - path: corpora/fulltext-test/en
       hash: md5
-      md5: dfb9554aa1e70aad25069421179c25d9.dir
-      size: 352601068
+      md5: 7755275021a813299bd36b487a33f3f9.dir
+      size: 352601216
       nfiles: 4347
     - path: data/projects/yso-en
       hash: md5
-      md5: c11005f1118199e23adf2fe9653250d3.dir
-      size: 1265236635
+      md5: fb4c9d5e1185d1c321e54a75734358ae.dir
+      size: 1074391190
       nfiles: 3
     - path: venv-installed
       hash: md5
-      md5: 28b6d93cab3190791b2ac2145badd17c
-      size: 41
+      md5: ea68d35f27e9b5de18898973a2dea58e
+      size: 143
     params:
       projects.toml:
         yso-en:
-          name: YSO English (2026.3.Maimonides)
+          name: YSO English (2026.11.Nikomakhos)
           language: en
           backend: nn_ensemble
           sources: 
@@ -1118,20 +1118,20 @@ stages:
     outs:
     - path: reports/en-abo-theses.json
       hash: md5
-      md5: d12dd6280f6127b3473f4b60202df29e
-      size: 93
+      md5: f80faf10685a56ea0cd0ba1dc6970674
+      size: 91
     - path: reports/en-jyu-theses.json
       hash: md5
-      md5: def4886cde71c78eef2aea8d96893343
-      size: 91
+      md5: 3a1aa7ab1c35989ded87c95eb65393d0
+      size: 92
     - path: reports/en-kirjaesittelyt2021.json
       hash: md5
-      md5: 0e0060155ddb70d7a5452d01c02c9c0d
-      size: 93
+      md5: f54a9ec00ac7416c306ffda8b726e930
+      size: 92
     - path: reports/en-vapaakappaleet-orig.json
       hash: md5
-      md5: 8521179faa4d64cb89d9ec066836c368
-      size: 94
+      md5: 1e7c8470b8b6da5288804b2eef70a694
+      size: 93
   eval-en@fasttext-en:
     cmd:
     - venv/bin/annif eval yso-fasttext-en -j 1 -m F1@5 -m NDCG --metrics-file 
@@ -1147,18 +1147,18 @@ stages:
     deps:
     - path: corpora/fulltext-test/en
       hash: md5
-      md5: dfb9554aa1e70aad25069421179c25d9.dir
-      size: 352601068
+      md5: 7755275021a813299bd36b487a33f3f9.dir
+      size: 352601216
       nfiles: 4347
     - path: data/projects/yso-fasttext-en
       hash: md5
-      md5: 6ce3bb6628223438c0a6ca27d8c028a9.dir
-      size: 4125291040
+      md5: 15ccdb2be3ca45e9a7754ef3429f746f.dir
+      size: 4131743802
       nfiles: 2
     - path: venv-installed
       hash: md5
-      md5: 28b6d93cab3190791b2ac2145badd17c
-      size: 41
+      md5: ea68d35f27e9b5de18898973a2dea58e
+      size: 143
     params:
       projects.toml:
         yso-fasttext-en:
@@ -1182,19 +1182,19 @@ stages:
     outs:
     - path: reports/fasttext-en-abo-theses.json
       hash: md5
-      md5: 60cf31aad47322b5243a888833d4c113
+      md5: 9280339251f8132efc8c06b76caf4de0
       size: 92
     - path: reports/fasttext-en-jyu-theses.json
       hash: md5
-      md5: 25e7aefdde8771535eb3131fcb1a7aff
-      size: 93
+      md5: f92bb818a6c2850501a95ab0ab703283
+      size: 94
     - path: reports/fasttext-en-kirjaesittelyt2021.json
       hash: md5
-      md5: f2ab09d11f30635ee5eaae100faa327c
-      size: 94
+      md5: 3e1d4901327b9a1b9c6447df6a9595d3
+      size: 93
     - path: reports/fasttext-en-vapaakappaleet-orig.json
       hash: md5
-      md5: 492deaaa38861b7ffbebcefca243b8ad
+      md5: 32f520a2cde5f3ccd72beaebbb19e295
       size: 94
   eval-fi@fasttext-fi:
     cmd:
@@ -1215,18 +1215,18 @@ stages:
     deps:
     - path: corpora/fulltext-test/fi
       hash: md5
-      md5: c59d372b133737d416794282fe140bfd.dir
-      size: 385777477
+      md5: 4dc3a6f95ac725fa08d530941b70effc.dir
+      size: 385777567
       nfiles: 7267
     - path: data/projects/yso-fasttext-fi
       hash: md5
-      md5: e440fa4c35f551fdab7a6f5186f8711b.dir
-      size: 7661959800
+      md5: 79dd8a8e81a89b48e35588218018ee9d.dir
+      size: 7670169670
       nfiles: 2
     - path: venv-installed
       hash: md5
-      md5: 28b6d93cab3190791b2ac2145badd17c
-      size: 41
+      md5: ea68d35f27e9b5de18898973a2dea58e
+      size: 143
     params:
       projects.toml:
         yso-fasttext-fi:
@@ -1250,24 +1250,24 @@ stages:
     outs:
     - path: reports/fasttext-fi-jyu-theses.json
       hash: md5
-      md5: e540dd72d790a6b64c9bc46f0b3943e2
-      size: 92
+      md5: 93aeebf3db4308e51759c61b1c8e3bbd
+      size: 94
     - path: reports/fasttext-fi-kirjaesittelyt2021.json
       hash: md5
-      md5: db895fdb018e24ba99e128dac028e310
+      md5: 2fc2447e4ba6dd980dff9d2e295f9ace
       size: 94
     - path: reports/fasttext-fi-kirjastonhoitaja.json
       hash: md5
-      md5: 5762fcdfee26340f71871acbb8aaf8eb
-      size: 93
+      md5: 4ade8ebe44a5303e4d658689ee5294cc
+      size: 92
     - path: reports/fasttext-fi-satakunnan-kansa.json
       hash: md5
-      md5: 4165935fa2588555082282637c6e7c19
-      size: 93
+      md5: 78227a462f788643e81dbf638ca8b4c8
+      size: 94
     - path: reports/fasttext-fi-vapaakappaleet-orig.json
       hash: md5
-      md5: 868aa1792cc50b127f5f72a7d3e1a17e
-      size: 93
+      md5: e19099aa12dd7fb737201dd593fa28f6
+      size: 95
   eval-fi@mllm-fi:
     cmd:
     - venv/bin/annif eval yso-mllm-fi -j 10 -m F1@5 -m NDCG --metrics-file 
@@ -1287,18 +1287,18 @@ stages:
     deps:
     - path: corpora/fulltext-test/fi
       hash: md5
-      md5: c59d372b133737d416794282fe140bfd.dir
-      size: 385777477
+      md5: 4dc3a6f95ac725fa08d530941b70effc.dir
+      size: 385777567
       nfiles: 7267
     - path: data/projects/yso-mllm-fi
       hash: md5
-      md5: f12bab092bb9b06ffb04741bdf847f2b.dir
-      size: 35191443
+      md5: 6314831cf6ecc9865ca2dfd8a3b5b1f2.dir
+      size: 35270671
       nfiles: 2
     - path: venv-installed
       hash: md5
-      md5: 28b6d93cab3190791b2ac2145badd17c
-      size: 41
+      md5: ea68d35f27e9b5de18898973a2dea58e
+      size: 143
     params:
       projects.toml:
         yso-mllm-fi:
@@ -1313,24 +1313,24 @@ stages:
     outs:
     - path: reports/mllm-fi-jyu-theses.json
       hash: md5
-      md5: 7d4adf11f199b66927e0b7aa585b18ef
-      size: 92
+      md5: 90e9e763fb74396e72a3c22e1165a860
+      size: 91
     - path: reports/mllm-fi-kirjaesittelyt2021.json
       hash: md5
-      md5: 140e1b828e0de273a75575f2696c4ed0
-      size: 94
+      md5: f46d3c90ea5da3c015461f259f2332e9
+      size: 93
     - path: reports/mllm-fi-kirjastonhoitaja.json
       hash: md5
-      md5: 802f451970df13ba24c7ccd7fed7d065
-      size: 94
+      md5: 7e761f5deb4f3eb615cefbb3d19623ee
+      size: 93
     - path: reports/mllm-fi-satakunnan-kansa.json
       hash: md5
-      md5: f097cba2e6026696ffea8d9f09c517cf
-      size: 93
+      md5: 6475f141bd0eb8bbb0bc9af16d98aa51
+      size: 94
     - path: reports/mllm-fi-vapaakappaleet-orig.json
       hash: md5
-      md5: 4faec93cde7468a9a3905cd3b64ee8cd
-      size: 95
+      md5: f961ef6aa10975eb70ddc67e6ab491fe
+      size: 93
   eval-fi@bonsai-fi:
     cmd:
     - venv/bin/annif eval yso-bonsai-fi -j 10 -m F1@5 -m NDCG --metrics-file 
@@ -1350,18 +1350,18 @@ stages:
     deps:
     - path: corpora/fulltext-test/fi
       hash: md5
-      md5: c59d372b133737d416794282fe140bfd.dir
-      size: 385777477
+      md5: 4dc3a6f95ac725fa08d530941b70effc.dir
+      size: 385777567
       nfiles: 7267
     - path: data/projects/yso-bonsai-fi
       hash: md5
-      md5: b1e360a39f60a3a688364d65470a99f6.dir
-      size: 5457797850
+      md5: 53b2a863d10c570a59f7149f1865edc3.dir
+      size: 5494689837
       nfiles: 6
     - path: venv-installed
       hash: md5
-      md5: 28b6d93cab3190791b2ac2145badd17c
-      size: 41
+      md5: ea68d35f27e9b5de18898973a2dea58e
+      size: 143
     params:
       projects.toml:
         yso-bonsai-fi:
@@ -1381,24 +1381,24 @@ stages:
     outs:
     - path: reports/bonsai-fi-jyu-theses.json
       hash: md5
-      md5: b2de6db379df51c9253d25b337f0e9d4
-      size: 93
+      md5: 45a2b6d881376dff1e4c01fda9b4d51a
+      size: 92
     - path: reports/bonsai-fi-kirjaesittelyt2021.json
       hash: md5
-      md5: 5c746fcea68e995aef179148d682245f
-      size: 91
+      md5: f851996d9d97128752ab143338609087
+      size: 94
     - path: reports/bonsai-fi-kirjastonhoitaja.json
       hash: md5
-      md5: d550585ac64e910c3658c5be5c0a312d
-      size: 92
+      md5: 8e51be1560c6e336bc63f1344e034552
+      size: 93
     - path: reports/bonsai-fi-satakunnan-kansa.json
       hash: md5
-      md5: 9692f9bd8fb5fcc3125abc0bfe7f7ea0
+      md5: 55948cbf0e4b325f7979c0e4e41662b3
       size: 93
     - path: reports/bonsai-fi-vapaakappaleet-orig.json
       hash: md5
-      md5: fa711454e29e05dc59d8036ffeb8376c
-      size: 93
+      md5: 69d42e7756d244e59e5c71eb863f7733
+      size: 94
   eval-en@mllm-en:
     cmd:
     - venv/bin/annif eval yso-mllm-en -j 1 -m F1@5 -m NDCG --metrics-file 
@@ -1414,18 +1414,18 @@ stages:
     deps:
     - path: corpora/fulltext-test/en
       hash: md5
-      md5: dfb9554aa1e70aad25069421179c25d9.dir
-      size: 352601068
+      md5: 7755275021a813299bd36b487a33f3f9.dir
+      size: 352601216
       nfiles: 4347
     - path: data/projects/yso-mllm-en
       hash: md5
-      md5: 1da62da01de244564997047b5834a0d0.dir
-      size: 40325324
+      md5: a1d3ce342fc7ccf72ca4d5eba0b5bd28.dir
+      size: 40296221
       nfiles: 2
     - path: venv-installed
       hash: md5
-      md5: 28b6d93cab3190791b2ac2145badd17c
-      size: 41
+      md5: ea68d35f27e9b5de18898973a2dea58e
+      size: 143
     params:
       projects.toml:
         yso-mllm-en:
@@ -1440,20 +1440,20 @@ stages:
     outs:
     - path: reports/mllm-en-abo-theses.json
       hash: md5
-      md5: 6801b597bf3986c0790ae4bdbf26b510
-      size: 93
+      md5: 75093998a38bce45a3ef34250a6aae63
+      size: 91
     - path: reports/mllm-en-jyu-theses.json
       hash: md5
-      md5: 0cd6024650d228a5be08b7ee6fc998d3
-      size: 94
+      md5: 782f4451952ca6a620553f8500b81745
+      size: 92
     - path: reports/mllm-en-kirjaesittelyt2021.json
       hash: md5
-      md5: 84f6a73fff72ae1591f7ec3d04ae87bb
+      md5: 0dd828047d1694895072b53fa4963c63
       size: 93
     - path: reports/mllm-en-vapaakappaleet-orig.json
       hash: md5
-      md5: 83a8584fb18027b0e67205fdb2a1c9bf
-      size: 94
+      md5: 9e7f4fbd147babbea1ae47d269d1d107
+      size: 95
   eval-sv@bonsai-sv:
     cmd:
     - venv/bin/annif eval yso-bonsai-sv -j 1 -m F1@5 -m NDCG --metrics-file 
@@ -1469,18 +1469,18 @@ stages:
     deps:
     - path: corpora/fulltext-test/sv
       hash: md5
-      md5: 56f3d867cbc52c525d56d33a79c7f704.dir
-      size: 66738107
+      md5: 2b0bd4583165a2291cab2dcfd4b36490.dir
+      size: 66738110
       nfiles: 1878
     - path: data/projects/yso-bonsai-sv
       hash: md5
-      md5: 8d7e4001435b0c225d10e823d15e5e2c.dir
-      size: 1156713156
+      md5: 3418cfb90ec72a00ff260544aed2aff1.dir
+      size: 1151898606
       nfiles: 6
     - path: venv-installed
       hash: md5
-      md5: 28b6d93cab3190791b2ac2145badd17c
-      size: 41
+      md5: ea68d35f27e9b5de18898973a2dea58e
+      size: 143
     params:
       projects.toml:
         yso-bonsai-sv:
@@ -1500,19 +1500,19 @@ stages:
     outs:
     - path: reports/bonsai-sv-abo-theses.json
       hash: md5
-      md5: a17148b7a90d5264cc445f4d801fb423
-      size: 94
+      md5: 982e3eade9657fae108e816eb4a343c3
+      size: 93
     - path: reports/bonsai-sv-jyu-theses.json
       hash: md5
-      md5: a8aea9da92a4dd64e4bd474094b65f80
-      size: 91
+      md5: 227f7a1696a25b145f66501c9dc65f34
+      size: 89
     - path: reports/bonsai-sv-kirjaesittelyt2021.json
       hash: md5
-      md5: 9d2d396e868af4de67b23a6878446336
-      size: 91
+      md5: 1dfee1e7a199c8743383aeb5bf9595b1
+      size: 93
     - path: reports/bonsai-sv-vapaakappaleet-orig.json
       hash: md5
-      md5: e72bce807e52fcc75f5d553c80ff9709
+      md5: 307befbf592bc68b1aca3239ab8fe901
       size: 92
   eval-sv@mllm-sv:
     cmd:
@@ -1529,18 +1529,18 @@ stages:
     deps:
     - path: corpora/fulltext-test/sv
       hash: md5
-      md5: 56f3d867cbc52c525d56d33a79c7f704.dir
-      size: 66738107
+      md5: 2b0bd4583165a2291cab2dcfd4b36490.dir
+      size: 66738110
       nfiles: 1878
     - path: data/projects/yso-mllm-sv
       hash: md5
-      md5: 0332ab0aac85c62ec7c12cc5bab4d356.dir
-      size: 18633880
+      md5: 8fef4f563e3ef40281e67421fbe230f2.dir
+      size: 18627916
       nfiles: 2
     - path: venv-installed
       hash: md5
-      md5: 28b6d93cab3190791b2ac2145badd17c
-      size: 41
+      md5: ea68d35f27e9b5de18898973a2dea58e
+      size: 143
     params:
       projects.toml:
         yso-mllm-sv:
@@ -1555,20 +1555,20 @@ stages:
     outs:
     - path: reports/mllm-sv-abo-theses.json
       hash: md5
-      md5: a0ab05965ed07034b06f00f5470b62a6
+      md5: 37d69c25884964b67814b0639f2872b9
       size: 92
     - path: reports/mllm-sv-jyu-theses.json
       hash: md5
-      md5: b08c0f88d1e273007a331bad4dfeb8c7
+      md5: f4656d225cef181cc50b2a27fcb14a75
       size: 91
     - path: reports/mllm-sv-kirjaesittelyt2021.json
       hash: md5
-      md5: 50e3d90a6c1ecd812e23a16212a14f28
+      md5: 1a1099994944b225af9efb00fcfb4b90
       size: 94
     - path: reports/mllm-sv-vapaakappaleet-orig.json
       hash: md5
-      md5: 2b2934a03a363555f70562ab714a032a
-      size: 94
+      md5: c55d528475bc9d3d674b968d335f0433
+      size: 92
   eval-fi@fi:
     cmd:
     - venv/bin/annif eval yso-fi -j 10 -m F1@5 -m NDCG --metrics-file 
@@ -1588,22 +1588,22 @@ stages:
     deps:
     - path: corpora/fulltext-test/fi
       hash: md5
-      md5: c59d372b133737d416794282fe140bfd.dir
-      size: 385777477
+      md5: 4dc3a6f95ac725fa08d530941b70effc.dir
+      size: 385777567
       nfiles: 7267
     - path: data/projects/yso-fi
       hash: md5
-      md5: b8072e3b693f5fbc439334020edb9d19.dir
-      size: 1265236635
+      md5: 12a965bb53f961886d7cda96acda4056.dir
+      size: 1074391190
       nfiles: 3
     - path: venv-installed
       hash: md5
-      md5: 28b6d93cab3190791b2ac2145badd17c
-      size: 41
+      md5: ea68d35f27e9b5de18898973a2dea58e
+      size: 143
     params:
       projects.toml:
         yso-fi:
-          name: YSO suomi (2026.3.Maimonides)
+          name: YSO suomi (2026.11.Nikomakhos)
           language: fi
           backend: nn_ensemble
           sources: 
@@ -1616,21 +1616,21 @@ stages:
     outs:
     - path: reports/fi-jyu-theses.json
       hash: md5
-      md5: fa0360b9068457844b07fd5d3789c378
+      md5: 28a570e2893560d5aa33a0506da18f48
       size: 92
     - path: reports/fi-kirjaesittelyt2021.json
       hash: md5
-      md5: d2d9e67824fee05525895d21bd97c94c
-      size: 93
+      md5: 66c7d1d4e535f54e143b97886154b98b
+      size: 94
     - path: reports/fi-kirjastonhoitaja.json
       hash: md5
-      md5: 26bd5708f1647d12ea0c614979763134
-      size: 93
+      md5: a84b077e101d59461b8be14bd5e17970
+      size: 92
     - path: reports/fi-satakunnan-kansa.json
       hash: md5
-      md5: a973442587b9d9e622af5bb5061f1cd6
-      size: 94
+      md5: 0b4bcaf60cdd0544f264bc7ce26da7de
+      size: 92
     - path: reports/fi-vapaakappaleet-orig.json
       hash: md5
-      md5: dcf23d0b99d9e2dea4b2d24fbe6b912c
-      size: 92
+      md5: a7a7044bd077047e323fdbd1f4115b64
+      size: 93

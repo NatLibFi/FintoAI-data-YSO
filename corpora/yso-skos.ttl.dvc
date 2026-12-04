@@ -1,11 +1,11 @@
-md5: c7b5b1abfb8de356246337819937d2d0
+md5: 5eb91998a8c53bd6c736e3449f6de0b0
 deps:
-- md5: a53ac7729245a958c458bd86a2bcc8f6
-  size: 36844217
+- md5: e0fbc111957b149a2078f5248b0d8047
+  size: 37053784
   path: /data/Annif-corpora/vocab/yso-skos.ttl
   hash: md5
 outs:
-- md5: a53ac7729245a958c458bd86a2bcc8f6
-  size: 36844217
+- md5: e0fbc111957b149a2078f5248b0d8047
+  size: 37053784
   path: yso-skos.ttl
   hash: md5
